@@ -15,6 +15,6 @@ A skilled player should be able to climb the system, win money, and possibly ear
 
 Emphasis on zero pay to win mechanics and little to zero random chance (again, thinking about league of legends gameplay where they try to make win condition skill based). Game should be marketed and perceived as free-to-play/pay-to-play.
 
- Game style to be decided, I'd like to make a game for each skill based pvp genre, rts, fps.
+ Game style to be decided, I'd like to make a game for each skill based pvp genre, rts, fps. (see page on rpg)
 
 Wager (can potentially play around with odds allowing weaker teams to wager less than stronger teams) payout to be 90-10 split between winning team and game dev (aka us).
