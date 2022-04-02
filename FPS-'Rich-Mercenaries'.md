@@ -4,7 +4,7 @@ A call of duty, cs go, type fps shooter. Two competing teams of 15 players (30 t
 
 Our percentage of the wager is 1/10th to cover server costs and pay employee's/company.
 
-The once daily large buy in 100 dollars; Because this is where the real incentive for players to play our game. I propose a 4 tier (16 teams)  mini tourney design. 16 teams = 48 players = $48,000 wager. We get 1/10th at $4,800 and the winning team of 15 players gets to split $43,200. That's $2,880 for a 100 dollar buy in.
+The once daily large buy in 100 dollars; Because this is where the real incentive for players to play our game. I propose a 5 tier (16 teams)  mini tourney design. 16 teams = 48 players = $48,000 wager. We get 1/10th at $4,800 and the winning team of 15 players gets to split $43,200. That's $2,880 for a 100 dollar buy in.
 
 Do deal with player fatigue and keep them playing aka spending money, I propose multiple wager stages of "quick match" Where your buy ins are $20, $10, $2. This will encourage players to play and build up their skill. A skilled player winning most of their matches should average $30-$40 per hour.
 
