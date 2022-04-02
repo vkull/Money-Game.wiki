@@ -23,7 +23,7 @@ These boss battles will be designed around the idea of "needing brute force of n
 
  Additionally players should be incentivized to 'grief' eachother via pvp kills. I propose 1 free life for every 100 consecutive pvp kills. Aswell as a bounty system where players that have consecutively killed 70 plus players gain a 'bounty' only claimable by someone without a bounty. The bounty will also be worth 1 free life.
 
-This should encourage players to 'gate keep' and fight amongst themselves instead of working together to complete the game sooner.
+This should encourage players to 'gate keep' and fight amongst themselves instead of working together to complete the game sooner. A smart player will hang around after a boss fight and kill those trying to get through for easy kills, maybe give them a vantage point and some range weapons to shoot players trying to 'storm the beach'
 
 ![Opera Snapshot_2022-04-01_164344_Labyrinth%20map%20layout%20idea webp](https://user-images.githubusercontent.com/87918778/161354851-4aee7285-2804-498e-8fdc-47797761b6cb.png)
 
