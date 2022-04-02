@@ -1,5 +1,5 @@
 ![I hate to admit but we're more or less creating this as a real game concept](https://user-images.githubusercontent.com/87918778/161354605-352d51e0-ac62-404f-9116-fe4f05463e17.jpg)
-RPG dark souls like dudgeon crawler, 100 unique designed levels, each level more dangerous than the next. Each level will be designed around killing the player with a storming the beach type boss level every 10 floors (admin's playing the boss)
+RPG dark souls like dudgeon crawler, 100 unique designed levels, each level more dangerous than the next. Each level will be designed around killing the player with a storming the beach type boss level every 10th level (admin's playing the boss)
 
 Players spend money on lives to play the game. Something cheap like 10 cents because they will be dying lots. 1/10th of money spent on lives goes into a champion pot that will be claimed by the first person to complete the game. (The goal is to make the game so difficult player base will need to be in the thousands to force their way through boss levels.)
 
