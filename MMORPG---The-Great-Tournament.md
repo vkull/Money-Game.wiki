@@ -6,7 +6,11 @@ Players spend money on lives to play the game. Something cheap like 10 cents bec
 WHY THIS WILL MAKE US MONEY AND INCENTIVIS PLAYERS!!
 Basic math of achievable goal of 1,000 players. Each player dies 1000 times (10 dollars worth of lives). Thats 1,000,000 purchased lives at 10 cents. Thats 10,000 dollar jackpot for the winner and 90,000 dollars for us. Now imagine 10,000 players, or 100,000 players. At 100,000 players the jackpot goes up to 1,000,000 dollars and for us $9,000,000. Imagine the internet going crazy over a 100,000 jackpot just to complete an rpg.
 
-Perma-death is always on. If a player gets to the 99th level and dies they need to purchase a new life and start back at level 1. If the game is too difficult and we reach a crazy high goal with purchases we can implement a 'checkpoint system' so players can actually climb the levels and win the jackpot.
+Check Points and perma death: Depending on testing we can take this two ways.
+
+1. Perma-death is always on. If a player gets to the 99th level and dies they need to purchase a new life and start back at level 1. If the game is too difficult and we reach a crazy high goal with purchases we can implement a 'checkpoint system' so players can actually climb the levels and win the jackpot.
+
+2. Check points. After each boss battle can be a check point, this would incentivize players to risk their lives killing other players for extra free lives. Also would allow an end game should completion take too long. (If we get crazy high player base I don't want check points because everything is designed to be beaten with brute force numbers.)
 
 
 ![Labyrinth traps and tricks](https://user-images.githubusercontent.com/87918778/161354648-2a6406f5-22f6-4278-82bf-998a29ee6043.jpg)
