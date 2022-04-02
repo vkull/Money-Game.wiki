@@ -17,4 +17,4 @@ Emphasis on zero pay to win mechanics and little to zero random chance (again, t
 
  Game style to be decided, I'd like to make a game for each skill based pvp genre, rts, fps. (see page on rpg)
 
-Wager (can potentially play around with odds allowing weaker teams to wager less than stronger teams) payout to be 90-10 split between winning team and game dev (aka us).
+Wager (can potentially play around with odds allowing weaker teams to wager less than stronger teams) payout to be 90-10 split between winning team and game dev (aka us). Example: 10 players wager 10 dollars, wager pool is 100 dollars, we get 10 dollars and winning team gets 90 split.
