@@ -18,3 +18,32 @@ Emphasis on zero pay to win mechanics and little to zero random chance (again, t
  Game style to be decided, I'd like to make a game for each skill based pvp genre, rts, fps. (see page on rpg)
 
 Wager (can potentially play around with odds allowing weaker teams to wager less than stronger teams) payout to be 90-10 split between winning team and game dev (aka us). Example: 10 players wager 10 dollars, wager pool is 100 dollars, we get 10 dollars and winning team gets 90 split.
+
+
+FOR THE SAKE OF MAKING MY EXPLINATION AS SIMPLE AS POSSIBLE:
+
+1. "Basketball explanation"
+
+You have two players wanting to play basketball.
+
+Each player is so confident they'll win they will each wager $10.00 against the other. 
+
+We the game devs, provide the basketball court and charge them a 1/10 fee ($2.00).
+
+The winning player collects $18.00
+
+The basketball court (aka us game devs) make money on players wanting to play the game and win money.
+
+2. Arcade explanation 
+
+A local arcade gets a new arcade machine
+
+The arcade machine costs $1.00 to play
+
+Not everyone wins the game and they lose their $1.00
+
+The winnings pot grows
+
+Eventually someone wins and collects the winnings pot.
+
+The arcade machine owner (aka game devs) takes a portion of the winnings.
